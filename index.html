@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Development Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section>
+        <!-- Login Card -->
+        <div class="card-1">
+            <div class="authentication">
+                <form onsubmit="return false;">
+                    <h2>Login to Attend the Quiz</h2>
+                    <input type="text" name="text" class="username" id="username" placeholder="Enter Username"><br>
+                    <input type="password" name="password" class="pswd" id="pswd" placeholder="Enter Password"><br>
+                    <div class="login-btn-container">
+                        <button type="button" class="btn" onclick="login()">Login</button>
+                    </div>
+                    <p id="login-message"></p>
+                </form>
+            </div>
+        </div>
+
+        <!-- Quiz Card -->
+        <div class="card" id="card">
+            <h2>Web Development Quiz</h2>
+            <div class="card-container">
+                <form id="quiz-form">
+                    <h3 id="question"></h3>
+                    <label class="option">
+                        <input type="radio" name="answer" class="answer" value="a"><span id="option-a"></span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="answer" class="answer" value="b"><span id="option-b"></span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="answer" class="answer" value="c"><span id="option-c"></span>
+                    </label>
+                    <label class="option">
+                        <input type="radio" name="answer" class="answer" value="d"><span id="option-d"></span>
+                    </label>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+                <div class="result" id="result"></div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>

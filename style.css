@@ -1,0 +1,254 @@
+body {
+    /* Base styles */
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0f172a;
+    color: white;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%; 
+}
+/* Card Section of the Quiz */
+#card {
+    display: none;
+}
+
+.card h2,
+.card-1 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px; 
+}
+
+/* Base styles for Card Containers (Login and Quiz) */
+.card-container,
+.card-1 .authentication {
+    background-color: #1e293b;
+    width: 400px; 
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 16px rgba(107, 213, 231, 0.808);
+    box-sizing: border-box;
+}
+
+/* Quiz Option/Button Styles */
+.card-container .option {
+    padding: 15px;
+    margin-bottom: 15px;
+    display: block; 
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #334155;
+    transition: background-color 0.3s;
+    font-size: 16px; 
+}
+.card-container .option:hover {
+    background-color: #475569;
+}
+
+/* General Button Styles */
+.card-container .btn,
+.card-1 .btn {
+    width: 100%; 
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 8px;
+    background-color: #096683;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    font-size: 16px; 
+}
+.card-container .btn:hover,
+.card-1 .btn:hover {
+    background-color: #065266;
+}
+
+/* Input Field Styles */
+.card-1 .username,
+.card-1 .pswd {
+    width: 100%; 
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    background-color: #334155;
+    border: none;
+    color: white;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+.card-1 .username::placeholder,
+.card-1 .pswd::placeholder {
+    color: #cbd5e1;
+    font-size: 16px;
+}
+.card-1 .username:focus,
+.card-1 .pswd:focus {
+    outline: 2px solid #0ea5e9;
+    background-color: #475569;
+}
+
+#login-message {
+    margin-top: 15px;
+    font-size: 16px;
+    text-align: center;
+    font-weight: bold;
+}
+#login-message.error { color: #f87171; }
+#login-message.success { color: #34d399; }
+#login-message.info { color: #facc15; }
+
+.result {
+    margin-top: 20px;
+    font-size: 20px;
+    text-align: center;
+}
+.result.excellent { color: #34d399; }
+.result.good { color: #facc15; }
+.result.try-again { color: #f87171; }
+
+#retry{
+    background-color: #096683;
+    color: white;
+    width:80px;
+    height: 40px;
+    border-radius: 8px;
+    border: none;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+#retry:hover{
+    background-color: #065266;
+}
+
+/* --- RESPONSIVE STYLES --- */
+/* 1. Mobile/Small Tablet (Max Width: 480px) */
+
+@media (max-width: 480px) {
+    .card-container,
+    .card-1 .authentication {
+        width: 90%; 
+        max-width: 200px; 
+        padding: 10px; 
+    }
+    .card h2,
+    .card-1 h2 {
+        font-size: 15px;
+    }
+    .card-container .option {
+        padding: 10px;
+        font-size: 12px; /
+    }
+    .card-1 .username,
+    .card-1 .pswd {
+        padding: 8px;
+        font-size: 12px; 
+    }
+    .card-container .btn,
+    .card-1 .btn {
+        height: 20px;
+        font-size: 15px;
+    }
+    #question {
+        font-size: 14px;
+    }
+}
+
+/* 1. Mobile/Small Tablet (Max Width: 719px) */
+/* Covers 320px up to 719px */
+@media (max-width: 719px) {
+    .card-container,
+    .card-1 .authentication {
+        width: 90%; 
+        max-width: 300px; 
+        padding: 20px; 
+    }
+    .card h2,
+    .card-1 h2 {
+        font-size: 20px;
+    }
+    .card-container .option {
+        padding: 10px;
+        font-size: 14px; 
+    }
+    .card-1 .username,
+    .card-1 .pswd {
+        padding: 10px;
+        font-size: 14px; 
+    }
+    .card-container .btn,
+    .card-1 .btn {
+        height: 35px;
+        font-size: 15px;
+    }
+    #question {
+        font-size: 16px;
+    }
+}
+
+/* 2. Tablet (Min Width: 720px and Max Width: 1023px) */
+/* Covers 720px up to 1023px */
+@media (min-width: 720px) and (max-width: 1023px) {
+    .card-container,
+    .card-1 .authentication {
+        width: 400px; 
+        padding: 35px;
+    }
+    .card h2,
+    .card-1 h2 {
+        font-size: 22px;
+    }
+    .card-container .option {
+        padding: 18px;
+        font-size: 17px;
+    }
+    .card-1 .username,
+    .card-1 .pswd {
+        padding: 15px;
+        font-size: 17px;
+    }
+    .card-container .btn,
+    .card-1 .btn {
+        height: 45px;
+        font-size: 17px;
+    }
+    #question {
+        font-size: 18px;
+    }
+}
+
+/* 3. Desktop (Min Width: 1024px and above) */
+/* All sizes set to the largest desired size for 1024px+ */
+@media (min-width: 1024px) {
+    .card-container,
+    .card-1 .authentication {
+        width: 500px; 
+        padding: 50px;
+    }
+    .card h2,
+    .card-1 h2 {
+        font-size: 24px;
+    }
+    .card-container .option {
+        padding: 25px;
+        font-size: 20px;
+    }
+    .card-1 .username,
+    .card-1 .pswd {
+        padding: 20px;
+        font-size: 20px;
+    }
+    .card-container .btn,
+    .card-1 .btn {
+        height: 50px;
+        font-size: 18px;
+    }
+    #question {
+        font-size: 20px;
+    }
+}
