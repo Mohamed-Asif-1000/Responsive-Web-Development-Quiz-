@@ -74,13 +74,13 @@ To run this project locally:
 
 1. Clone the repository:
 ```bash
-git clone 
+git clone https://github.com/Mohamed-Asif-1000/Responsive-Web-Development-Quiz-.git
 ```
 
 2. Navigate to the Project Folder:
 ```bash
 
-cd 
+cd Responsive Web Development Quiz
 
 ```
 
@@ -90,28 +90,29 @@ cd
 
 ## 🧮 How It Works
 
-**Login :** Enter a valid username and password to access the quiz also Invalid login attempts are blocked with error messages.
+**Login :**   Enter a valid username and password to access the quiz also Invalid login attempts are blocked with error messages.
 
-**Answering Questions:** Select one of the multiple-choice options for each question and Submit to proceed to the next question.
+**Answering Questions:**  Select one of the multiple-choice options for each question and Submit to proceed to the next question.
 
-**Scoring:** Correct answers increment your score with Final score is displayed at the end with feedback: `Excellent`, `Good` or `Try Again`.
+**Scoring:**   Correct answers increment your score with Final score is displayed at the end with feedback: `Excellent`, `Good` or `Try Again`.
 
-**Retry Quiz:** Click the "Retry" button to reset the quiz and login form for a new attempt.
+**Retry Quiz:**  Click the "Retry" button to reset the quiz and login form for a new attempt.
 
 ---
 
 ## 🌍 Live Demo
 
 You can view the live version of the website here:  
-👉 []()
+
+👉 [https://mohamed-asif-1000.github.io/Responsive-Web-Development-Quiz-/](https://mohamed-asif-1000.github.io/Responsive-Web-Development-Quiz-/)
 
 ---
 
 ## 📱 Responsive Design
 
-**🖥️ Desktop:** Quiz and login cards are centered with clear spacing, large fonts, and well-aligned buttons.
+**🖥️ Desktop:**   Quiz and login cards are centered with clear spacing, large fonts, and well-aligned buttons.
 
-**📱 Tablet/Mobile:** Cards scale to screen width. Font sizes and button heights adjust for readability. Smooth, touch-friendly interaction for options and buttons is maintained.
+**📱 Tablet/Mobile:**   Cards scale to screen width. Font sizes and button heights adjust for readability. Smooth, touch-friendly interaction for options and buttons is maintained.
 
 ---
 
